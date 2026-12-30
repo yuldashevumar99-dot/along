@@ -1,0 +1,29 @@
+{
+    "name":  "along",
+    "version":  "1.0.0",
+    "private":  true,
+    "description":  "A study timer with a cat who watches you work",
+    "homepage":  "https://yuldashevumar99-dot.github.io/along/",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/yuldashevumar99-dot/along.git"
+                   },
+    "author":  "Umar Yuldoshev",
+    "license":  "MIT",
+    "type":  "module",
+    "engines":  {
+                    "node":  "\u003e=22.18"
+                },
+    "scripts":  {
+                    "dev":  "vite",
+                    "build":  "vite build \u0026\u0026 node portable.mjs"
+                },
+    "dependencies":  {
+                         "@fontsource-variable/nunito":  "^5.3.1",
+                         "@fontsource/fraunces":  "^5.3.2",
+                         "lucide-react":  "^1.94.0",
+                         "react":  "^19.3.1",
+                         "react-dom":  "^19.3.1",
+                         "vite":  "^8.4.4"
+                     }
+}
