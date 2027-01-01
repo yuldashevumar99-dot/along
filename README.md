@@ -2,9 +2,9 @@
 
 A study timer with a cat who watches you work.
 
-**[Open it in your browser](https://yuldashevumar99-dot.github.io/along/)**. No account, no install.
+**[Open it in your browser](https://umar-yuldoshev.github.io/along/)**. No account, no install.
 
-[![Along at dusk: a timer over an open window, a cat looking at the sea](docs/home.jpg)](https://yuldashevumar99-dot.github.io/along/)
+[![Along at dusk: a timer over an open window, a cat looking at the sea](docs/home.jpg)](https://umar-yuldoshev.github.io/along/)
 
 Pick a window to sit at and press Start. Miso the cat stays with you until the timer runs out. You can rename the cat. You can't make it study.
 
